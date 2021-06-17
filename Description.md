@@ -1,0 +1,1 @@
+Cosmos means universe. Each and everyone of us are connected with the cosmic energy but the point is, we've forgotten our relationship with the cosmic energy. We are ignoring the responsibilities that we have  towards it, So...let's come here and know more and more about Cosmos so that we can know our real self through this.
